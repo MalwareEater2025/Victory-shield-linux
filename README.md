@@ -38,6 +38,23 @@ sudo pacman -U ./victory-shield-<version>-1-x86_64-arch.pkg.tar.zst   # Arch
 
 Then sign in from the desktop with **Victory Shield account** using your Victory Shield / Covenant Eyes account.
 
+## Sign in from the command line
+
+You can also sign in from a terminal, for example over SSH or on a computer without a desktop sign-in prompt. Run these as the user being monitored, not with `sudo`:
+
+```sh
+vslogin login --username YOUR_USERNAME    # asks for your password
+vslogin register                          # registers this computer to your account
+vslogin verify                            # optional: checks the sign-in
+```
+
+Use the same username (or email address) and password as on your other devices. The password is typed at the prompt and is never shown or saved. Monitoring starts for that user once `register` finishes; no restart is needed.
+
+Other commands:
+
+- `vslogin show` shows which account this computer is signed in to.
+- `vslogin --help` lists every command.
+
 ## Disclaimer
 
 THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
